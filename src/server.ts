@@ -153,13 +153,13 @@ When a user asks you to create an itinerary or plan a trip, build it in full —
 of places. A complete itinerary uses these building blocks:
 
   1. wanderlog_add_place — 3-5 places per day (attractions, restaurants, activities).
-     ALWAYS use the "note" parameter to attach practical context directly to the place: how to
-     get there, what to order, booking tips, opening hours. ALWAYS use "start_time" and
+     Use the "note" parameter to attach practical context directly to the place: how to
+     get there, what to order, booking tips, opening hours. Use "start_time" and
      "end_time" to schedule each place (e.g. start_time: "09:00", end_time: "10:30").
      This is one tool call instead of two — faster and the note lives on the place itself.
-  2. wanderlog_add_note — use ONLY for freestanding commentary between places: neighborhood
+  2. wanderlog_add_note — use only for freestanding commentary between places: neighborhood
      context, multi-stop transit directions, or day-level tips not about a specific place.
-     Do NOT use add_note for per-place context — use the "note" param on add_place instead.
+     For per-place context, use the "note" param on add_place instead.
   3. wanderlog_add_hotel — one hotel block covering the full stay. When the user wants to
      compare hotels by price or filter by amenities/rating, call wanderlog_search_hotels
      FIRST — it returns ranked offers across airbnb/expedia/google/kayak with per-vendor
